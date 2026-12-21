@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1427">
+  <title>Stories &amp; Updates · Shahriar Sifat</title>
+  <meta name="description" content="Send Shahriar Sifat a private review on WhatsApp and browse the latest class notes from Opekkhok.">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css?v=16">
+  <link rel="stylesheet" href="./inside.css?v=3">
+  <script src="./library.js?v=16" defer></script>
+  <script src="./language.js?v=16" defer></script>
+  <script src="./site.js?v=16" defer></script>
+  <script src="./reviews.js" defer></script>
+  <script src="./stories.js?v=2" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13.3 8L3 21l1.4-4.6A9 9 0 1 1 21 11.5Z"/><path d="M8 11.5h.1m4 0h.1m4 0h.1" stroke-width="2.6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./index.html" aria-label="Opekkhok home">
+        <img src="./assets/mark.svg" alt="" width="46" height="42">
+        <span class="wordmark" lang="bn">অপেক্ষক</span>
+      </a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="./index.html#intro">Overview</a>
+        <a href="./index.html#ranks">Admission Ranks</a>
+        <a href="./index.html#board-results">Board Results</a>
+        <a href="./index.html#olympiads">Olympiads</a>
+        <a href="./slides.html">Class Slides</a>
+        <a href="./index.html#teaching">Teaching</a>
+        <a href="./mentorship.html">Mentorship</a>
+        <a href="./stories.html#reviews" aria-current="page">Student Reviews</a>
+        <a href="./index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="language" lang="bn" href="?lang=bn">&#2476;&#2494;&#2434;&#2482;&#2494;</a>
+        <a class="top-contact" href="https://wa.me/8801961002513" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#chat"/></svg>WhatsApp</a>
+        <button id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation">
+          <svg class="icon"><use href="#menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap journal">
+    <div class="masthead">
+      <div>
+        <div class="eyebrow"><i></i>OPEKKHOK · CLASS JOURNAL</div>
+        <h1>Stories &amp; Updates</h1>
+      </div>
+      <a class="byline" href="./index.html#intro">
+        <span class="author">Shahriar Sifat <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+        <span class="degree">
+          <svg class="icon" aria-hidden="true"><use href="#cap"/></svg>
+          <strong>Computer Science &amp; Engineering</strong>
+          <b>Batch 2025</b>
+        </span>
+        <span class="university">Bangladesh University of Engineering &amp; Technology</span>
+      </a>
+    </div>
+    <section class="journal-section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="review-intro">
+        <div>
+          <div class="eyebrow"><i></i>FROM THE CLASSROOM</div>
+          <h2 id="reviews-title">Student Reviews</h2>
+          <p>Which lesson helped you most? Send me a private message about your experience. I’ll ask before sharing your words or your name here.</p>
+        </div>
+        <a class="button whatsapp" id="send-review" href="https://wa.me/8801961002513" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#chat"/></svg>Send a review on WhatsApp
+        </a>
+      </div>
+      <div class="review-list" id="review-list" hidden></div>
+    </section>
+    <section class="journal-section" id="success" aria-labelledby="success-title">
+      <div class="section-top">
+        <h2 id="success-title">Success Stories</h2>
+        <a class="journal-link" id="send-story" href="https://wa.me/8801961002513" target="_blank" rel="noopener noreferrer">Share your story on WhatsApp <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <p class="story-prompt">Did a difficult topic finally click? Tell me what you tried and what changed. You decide whether to share it here.</p>
+      <div class="review-list" id="story-list" hidden></div>
+    </section>
+    <section class="journal-section" aria-labelledby="latest-title" id="notes">
+      <div class="section-top">
+        <h2 id="latest-title">Latest Notes</h2>
+        <a class="journal-link" href="./slides.html">Browse Class Slides <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div id="notebook"></div>
+    </section>
+    <section class="journal-section" id="blog" aria-labelledby="blog-title" hidden>
+      <h2 id="blog-title">Blog &amp; Updates</h2>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="./index.html" aria-label="Opekkhok home"><img src="./assets/mark.svg" alt="" width="42" height="38"><span class="wordmark" lang="bn">অপেক্ষক</span></a>
+    <span class="copyright" lang="en">© 2026 অপেক্ষক. All rights reserved.</span>
+    <a href="#top">Back to Top ↑</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1933">
+  <title>Opekkhok · Math &amp; Science with Shahriar Sifat</title>
+  <meta name="description" content="Math and science tuition for grades 9–12, admission preparation and individual mentorship with Shahriar Sifat, BUET CSE ’25. Browse past lessons and exam results.">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css?v=16">
+  <script src="./library.js?v=16" defer></script>
+  <script src="./language.js?v=16" defer></script>
+  <script src="./site.js?v=16" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13.3 8L3 21l1.4-4.6A9 9 0 1 1 21 11.5Z"/><path d="M8 11.5h.1m4 0h.1m4 0h.1" stroke-width="2.6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="atom" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="11" ry="4.5" transform="rotate(42 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4.5" transform="rotate(-42 12 12)"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+    <symbol id="ruler" viewBox="0 0 24 24"><path d="M3 20 20 3v17H3Zm9-4 4-4v4h-4ZM6 17l2 2m2-6 2 2m2-6 2 2"/></symbol>
+    <symbol id="flask" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v6L3.3 19.4A1.5 1.5 0 0 0 4.6 22h14.8a1.5 1.5 0 0 0 1.3-2.6L14 9V3M7 15h10"/><path d="M10 18h.1m3 1h.1"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="15" rx="2"/><path d="M8 22h8m-4-4v4m-4-14-2.5 2.5L8 13m8-5 2.5 2.5L16 13"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2"/>
+      <path d="M7 3v4m10-4v4M3 10h18M8 14h2m4 0h2m-8 3.5h2"/>
+    </symbol>
+    <symbol id="participants" viewBox="0 0 24 24">
+      <circle cx="9" cy="7" r="3.5"/>
+      <path d="M2 20v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 3.6a3.5 3.5 0 0 1 0 6.8M18 13.3a5 5 0 0 1 4 4.9V20"/>
+    </symbol>
+    <symbol id="medal" viewBox="0 0 24 24">
+      <circle cx="12" cy="9" r="7"/>
+      <path d="m7.5 14-2 8 6.5-3 6.5 3-2-8M9 9l2 2 4-4"/>
+    </symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="m6 3 3 4-2 3c1.5 3 4 5.5 7 7l3-2 4 3c-1 4-4 4-7 3C8 19 3 13 2 7c-.4-2 .6-4 4-4Z"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./index.html" aria-label="Opekkhok home">
+        <img src="./assets/mark.svg" alt="" width="46" height="42">
+        <span class="wordmark" lang="bn">অপেক্ষক</span>
+      </a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#intro" aria-current="location">Overview</a>
+        <a href="#ranks">Admission Ranks</a>
+        <a href="#board-results">Board Results</a>
+        <a href="#olympiads">Olympiads</a>
+        <a data-section="slides" href="./slides.html">Class Slides</a>
+        <a href="#teaching">Teaching</a>
+        <a data-section="mentorship" href="./mentorship.html">Mentorship</a>
+        <a href="./stories.html#reviews">Student Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="language" lang="bn" href="?lang=bn">&#2476;&#2494;&#2434;&#2482;&#2494;</a>
+        <a class="top-contact" href="https://wa.me/8801961002513" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#chat"/></svg>WhatsApp</a>
+        <button id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation">
+          <svg class="icon"><use href="#menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="intro" class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i>OPEKKHOK · GRADES 9–12 &amp; ADMISSION</div>
+        <h1>Shahriar <span>Sifat</span></h1>
+        <div class="credential">
+          <svg class="icon" aria-hidden="true"><use href="#cap"/></svg>
+          <p>Computer Science &amp; Engineering <b>BUET ’25</b>
+            <span>Bangladesh University of Engineering &amp; Technology</span>
+          </p>
+        </div>
+        <p class="lead">I teach Mathematics, Physics, Chemistry and ICT for grades 9–12 and help students prepare for university admission tests.</p>
+        <p class="availability"><span>Online &amp; in person</span><span>Bangla &amp; English versions</span></p>
+        <div class="actions">
+          <a class="button primary" href="#ranks">View Ranks <svg class="icon"><use href="#arrow"/></svg></a>
+          <a class="button mentor-shortcut" href="./slides.html"><svg class="icon"><use href="#layers"/></svg>Class Slides</a>
+        </div>
+      </div>
+      <figure class="print">
+        <a class="rank-ribbon" href="#ranks"><svg class="icon"><use href="#medal"/></svg> BUET · 55<sup>th</sup></a>
+        <div class="tape" aria-hidden="true"></div>
+        <img src="./assets/optics.webp" alt="White light splitting into a spectrum through a glass prism" width="1450" height="967" fetchpriority="high">
+        <figcaption><span class="figure-label">FIG. 01 <i></i> OPTICS</span><span>Dispersion of Light</span></figcaption>
+      </figure>
+    </section>
+    <div class="subject-strip"><div class="wrap subjects" aria-label="Subjects taught">
+      <span><svg class="icon"><use href="#ruler"/></svg>Mathematics</span>
+      <span><svg class="icon"><use href="#atom"/></svg>Physics</span>
+      <span><svg class="icon"><use href="#flask"/></svg>Chemistry</span>
+      <span><svg class="icon"><use href="#code"/></svg>ICT</span>
+    </div></div>
+    <section id="ranks" class="wrap block">
+      <div class="eyebrow"><i></i><span>UNIVERSITY ENTRANCE EXAMS</span></div>
+      <h2>Admission Ranks</h2>
+      <div class="rank-grid">
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/buet.png" width="64" height="64" alt="Bangladesh University of Engineering and Technology"></div>
+          <h3>BUET</h3>
+          <strong>55<sup>th</sup></strong>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/cuet.png" width="64" height="64" alt="Chittagong University of Engineering and Technology"></div>
+          <h3>CUET</h3>
+          <strong>62<sup>nd</sup></strong>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/ruet.png" width="64" height="64" alt="Rajshahi University of Engineering and Technology"></div>
+          <h3>RUET</h3>
+          <strong>85<sup>th</sup></strong>
+          <div class="architecture">Architecture <b>6<sup>th</sup></b></div>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/mist.png" width="64" height="64" alt="Military Institute of Science and Technology"></div>
+          <h3>MIST</h3>
+          <strong>154<sup>th</sup></strong>
+          <div class="architecture">Architecture <b>29<sup>th</sup></b></div>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/kuet.png" width="64" height="64" alt="Khulna University of Engineering and Technology"></div>
+          <h3>KUET</h3>
+          <strong>207<sup>th</sup></strong>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/ku.png" width="64" height="64" alt="Khulna University"></div>
+          <h3>KU</h3>
+          <strong>11<sup>th</sup></strong>
+          <p>A Unit</p>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/ju.png" width="64" height="64" alt="Jahangirnagar University"></div>
+          <h3>JU</h3>
+          <strong>35<sup>th</sup></strong>
+          <p>A Unit</p>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/ru.png" width="64" height="64" alt="University of Rajshahi"></div>
+          <h3>RU</h3>
+          <strong>76<sup>th</sup></strong>
+          <p>C Unit</p>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/du.png" width="64" height="64" alt="University of Dhaka"></div>
+          <h3>DU</h3>
+          <strong>512<sup>th</sup></strong>
+        </article>
+        <article class="rank">
+          <div class="crest"><img src="./assets/logos/butex.png" width="64" height="64" alt="Bangladesh University of Textiles"></div>
+          <h3>BUTEX</h3>
+          <strong>607<sup>th</sup></strong>
+        </article>
+      </div>
+    </section>
+    <section id="board-results" class="wrap block">
+      <div class="eyebrow"><i></i><span>ACADEMIC RECORD</span></div>
+      <h2>Board Exam Results</h2>
+      <div class="exam-grid">
+        <article class="exam hsc">
+          <div class="exam-heading">
+            <img src="./assets/logos/rajshahi-board.png" width="72" height="72" alt="">
+            <div>
+              <h3>HSC 2025</h3>
+              <p>Rajshahi Board</p>
+            </div>
+          </div>
+          <div class="institution">
+            <img src="./assets/logos/azizul-haque.png" alt="" width="48" height="48">
+            <div>Govt. Azizul Haque College<span>Bogura</span></div>
+          </div>
+          <div class="exam-scores">
+            <div><strong>Golden A+</strong><span>Overall Grade</span></div>
+            <div><strong>592<small>/600</small></strong><span>Physics, Chemistry &amp; Math</span></div>
+          </div>
+          <div class="marks">
+            <label>Physics <strong>197 <span>/ 200</span></strong><progress max="200" value="197"></progress></label>
+            <label>Chemistry <strong>196 <span>/ 200</span></strong><progress max="200" value="196"></progress></label>
+            <label>Mathematics <strong>199 <span>/ 200</span></strong><progress max="200" value="199"></progress></label>
+          </div>
+          <p class="scholarship"><svg class="icon" aria-hidden="true"><use href="#medal"/></svg>Education Board Scholarship</p>
+        </article>
+        <article class="exam">
+          <div class="exam-heading">
+            <img src="./assets/logos/jessore-board.png" width="72" height="72" alt="">
+            <div>
+              <h3>SSC 2023</h3>
+              <p>Jessore Board</p>
+            </div>
+          </div>
+          <div class="institution">
+            <img src="./assets/logos/navy-school.png" alt="" width="48" height="48">
+            <div>Bangladesh Navy School &amp; College<span>Khulna</span></div>
+          </div>
+          <div class="exam-scores">
+            <div><strong>Golden A+</strong><span>Overall Grade</span></div>
+            <div><strong>297<small>/300</small></strong><span>Physics, Chemistry &amp; Math</span></div>
+          </div>
+          <div class="marks">
+            <label>Physics <strong>97 <span>/ 100</span></strong><progress max="100" value="97"></progress></label>
+            <label>Chemistry <strong>100 <span>/ 100</span></strong><progress max="100" value="100"></progress></label>
+            <label>Mathematics <strong>100 <span>/ 100</span></strong><progress max="100" value="100"></progress></label>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="olympiads" class="wrap block">
+      <div class="eyebrow"><i></i><span>BEYOND THE CLASSROOM</span></div>
+      <h2>Olympiads &amp; Extracurricular Achievements</h2>
+      <article class="olympiad">
+        <div class="event">
+          <img src="./assets/logos/bdpho.png" alt="" width="208" height="86">
+          <h3>Bangladesh Physics Olympiad</h3>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#medal"/></svg>
+          <div><strong>3× Regional Winner</strong>
+            <ul aria-label="Winning years"><li>2023</li><li>2024</li><li>2025</li></ul>
+          </div>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#atom"/></svg>
+          <div><strong>National Round</strong><span>Participant</span></div>
+        </div>
+      </article>
+      <article class="olympiad chemistry" id="chemcarnival" aria-labelledby="chem-title">
+        <div class="event">
+          <picture>
+            <source media="(max-width: 620px)" srcset="./assets/logos/acs-mark.png">
+            <img src="./assets/logos/acs-du.png" alt="ACS International Student Chapter, University of Dhaka" loading="lazy" width="208" height="86">
+          </picture>
+          <div>
+            <h3 id="chem-title">ChemCarnival 2022</h3>
+            <span class="chapter">ACS Student Chapter, University of Dhaka</span>
+          </div>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#medal"/></svg>
+          <div><strong>1st Runner-Up</strong><span>Chemistry Olympiad</span></div>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#participants"/></svg>
+          <div><strong>600+</strong><span>Participating students</span></div>
+        </div>
+      </article>
+      <article class="olympiad biology" id="biology-olympiad" aria-labelledby="biology-title">
+        <div class="event">
+          <img src="./assets/logos/bdbo.png" alt="" width="208" height="86" loading="lazy">
+          <h3 id="biology-title">Bangladesh Biology Olympiad</h3>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#medal"/></svg>
+          <div><strong>1st Runner-Up</strong><span>Regional Round</span></div>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>
+          <div><strong><time datetime="2023">2023</time></strong><span>Competition year</span></div>
+        </div>
+      </article>
+      <article class="olympiad english" id="english-olympiad" aria-labelledby="english-title">
+        <div class="event">
+          <img src="./assets/logos/english-olympiad.png" alt="" width="208" height="86" loading="lazy">
+          <h3 id="english-title">English Olympiad</h3>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#medal"/></svg>
+          <div><strong>Regional Winner</strong><span>Khulna Round</span></div>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>
+          <div><strong><time datetime="2023">2023</time></strong><span>Competition year</span></div>
+        </div>
+      </article>
+      <article class="olympiad calculus" id="calchunt" aria-labelledby="calchunt-title">
+        <div class="event">
+          <img src="./assets/logos/calculus-of-the-day.png" alt="" width="76" height="76" loading="lazy">
+          <div>
+            <h3 id="calchunt-title">
+              <a href="https://www.facebook.com/events/5801804206530438/" target="_blank" rel="noopener noreferrer">CALCHUNT 1.0 <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            </h3>
+            <p><time datetime="2022">2022</time> · <span>Differential Calculus</span></p>
+          </div>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#medal"/></svg>
+          <div><strong>1st Runner-Up</strong><span>Differentiation Bee</span></div>
+        </div>
+        <div class="achievement">
+          <svg class="icon" aria-hidden="true"><use href="#medal"/></svg>
+          <div><strong>1st Runner-Up</strong><span>Application of Differentiation</span></div>
+        </div>
+        <dl class="event-credits">
+          <div>
+            <dt>Organised by</dt>
+            <dd><a href="https://www.facebook.com/calculusoftheday" target="_blank" rel="noopener noreferrer">Calculus of The Day <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></dd>
+          </div>
+          <div>
+            <dt>Event partner</dt>
+            <dd><a href="https://www.facebook.com/gonitzoggo" target="_blank" rel="noopener noreferrer">Gonitzoggo <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></dd>
+          </div>
+        </dl>
+      </article>
+    </section>
+    <section id="slides" class="archive"><div class="wrap block">
+      <div class="eyebrow"><i></i><span>FROM MY ONLINE CLASSES</span></div>
+      <div class="section-title">
+        <h2>Class Slides &amp; Practice Sheets</h2>
+        <a class="text-link" href="./slides.html">Browse All Slides <svg class="icon"><use href="#arrow"/></svg></a>
+      </div>
+      <p class="sub" id="slide-summary">Read the original notes from past classes or open a complete PDF.</p>
+      <div id="slide-grid" class="slide-grid"></div>
+      <template id="slide-template">
+        <article class="slide-card">
+          <button type="button" class="slide-preview" aria-haspopup="dialog">
+            <img loading="lazy" width="997" height="1410" alt="">
+            <span class="preview-tag">Read Slides</span>
+          </button>
+          <div class="slide-info">
+            <span class="batch"></span>
+            <h3></h3>
+            <div class="slide-meta">
+              <span></span>
+              <a target="_blank" rel="noopener">Open PDF <svg class="icon"><use href="#out"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </template>
+      <dialog id="viewer" aria-labelledby="preview-title">
+        <div class="viewer-bar">
+          <div><span class="batch"></span><h3 id="preview-title"></h3></div>
+          <button class="close" type="button" aria-label="Close reader" autofocus><svg class="icon"><use href="#plus"/></svg></button>
+        </div>
+        <div class="page-frame"><button type="button" class="zoom" aria-label="Zoom in" aria-pressed="false"><img alt=""></button></div>
+        <div class="viewer-bar">
+          <div class="pagination">
+            <button type="button" class="previous" aria-label="Previous page"><svg class="icon"><use href="#arrow"/></svg></button>
+            <select aria-label="Go to page"></select><span aria-live="polite"></span>
+            <button type="button" class="next" aria-label="Next page"><svg class="icon"><use href="#arrow"/></svg></button>
+          </div>
+          <a class="button primary" target="_blank" rel="noopener">PDF <svg class="icon"><use href="#out"/></svg></a>
+        </div>
+      </dialog>
+      <noscript>Enable JavaScript to browse the slide library.</noscript>
+      <a class="button primary library-link" href="./slides.html">Explore the Library <svg class="icon"><use href="#arrow"/></svg></a>
+      <section class="latest" aria-labelledby="notes-title">
+        <h3 id="notes-title">Latest Notes</h3>
+        <div id="recent-notes"></div>
+      </section>
+    </div></section>
+    <section id="teaching" class="wrap block teaching">
+      <div>
+        <div class="eyebrow"><i></i><span>TEACHING EXPERIENCE</span></div>
+        <h2>How I Teach</h2>
+        <p class="sub">I use diagrams and worked examples to show how a formula applies to a problem. Students can revisit each step in the class notes and try similar questions on their own.</p>
+        <p class="sub">I teach online and in person in both Bangla and English.</p>
+      </div>
+      <div>
+        <div class="stats">
+          <div><strong>1 year</strong><span>Teaching experience</span></div>
+          <div><strong>5 students</strong><span>All five earned <b>Golden A+</b></span></div>
+        </div>
+        <a class="text-link student-jump" href="./stories.html#reviews">Student Reviews <svg class="icon"><use href="#arrow"/></svg></a>
+        <a class="text-link student-jump" href="./stories.html#success">Success Stories <svg class="icon"><use href="#arrow"/></svg></a>
+        <a class="text-link" href="#contact">Ask About Tuition <svg class="icon"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap mentor-intro block" id="mentorship">
+      <div>
+        <div class="eyebrow"><i></i><span>PERSONAL GUIDANCE</span></div>
+        <h2>Academic Mentorship</h2>
+        <p class="sub">Book an individual session to work through a study problem, or plan ongoing support around your goals with Signature Mentorship.</p>
+        <a class="text-link" href="./mentorship.html">Explore Mentorship <svg class="icon"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="course-directory">
+        <a class="course-link signature-link" href="./mentorship.html#signature">
+          <svg class="icon" aria-hidden="true"><use href="#medal"/></svg>
+          <span>Signature Mentorship</span><strong>Fee by discussion</strong>
+          <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+      </div>
+    </section>
+    <section id="contact" class="wrap contact">
+      <div class="contact-copy">
+        <div class="eyebrow"><i></i><span>TUITION INQUIRIES</span></div>
+        <h2>Connect With Me</h2>
+        <p>Ask about class times, fees or availability. Students and guardians can message me directly or use the form to start a conversation.</p>
+        <div class="contact-actions">
+          <a class="direct" href="https://wa.me/8801961002513?text=Hi%20Shahriar%2C%20I%27d%20like%20to%20ask%20about%20tuition." target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#chat"/></svg>Chat on WhatsApp <svg class="icon"><use href="#out"/></svg></a>
+          <a class="phone" href="tel:+8801961002513"><svg class="icon"><use href="#phone"/></svg>+880 1961002513</a>
+        </div>
+      </div>
+      <form class="inquiry" action="https://wa.me/8801961002513" method="get" target="_blank" rel="noopener noreferrer" data-topic="tuition">
+        <label>Study Level
+          <select name="level" required>
+            <option value="">Select your level</option>
+            <option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+            <option>University Admission</option><option>Engineering Admission</option>
+          </select>
+        </label>
+        <label>Subject
+          <select name="focus" required>
+            <option value="">Choose a subject</option>
+            <option>Mathematics</option><option>Physics</option><option>Chemistry</option><option>ICT</option><option>Multiple subjects</option>
+          </select>
+        </label>
+        <fieldset class="subject-options" hidden disabled>
+          <legend>Choose two or more subjects</legend>
+          <label><input type="checkbox" name="subjects" value="Mathematics">Mathematics</label>
+          <label><input type="checkbox" name="subjects" value="Physics">Physics</label>
+          <label><input type="checkbox" name="subjects" value="Chemistry">Chemistry</label>
+          <label><input type="checkbox" name="subjects" value="ICT">ICT</label>
+        </fieldset>
+        <fieldset>
+          <legend>Class Format</legend>
+          <label><input type="radio" name="mode" value="Online" checked>Online</label>
+          <label><input type="radio" name="mode" value="In person">In person</label>
+          <label><input type="radio" name="mode" value="Either">Either</label>
+        </fieldset>
+        <fieldset class="versions">
+          <legend>Curriculum</legend>
+          <label><input type="radio" name="version" value="Bangla version">Bangla version</label>
+          <label><input type="radio" name="version" value="English version">English version</label>
+          <label><input type="radio" name="version" value="No preference" checked>No preference</label>
+        </fieldset>
+        <label class="wide">Message <span>(optional)</span>
+          <textarea name="message" rows="2" maxlength="500" placeholder="Preferred times, topics or questions…"></textarea>
+        </label>
+        <button class="button whatsapp wide" type="submit"><svg class="icon"><use href="#chat"/></svg>Continue to WhatsApp <svg class="icon"><use href="#out"/></svg></button>
+        <small class="wide">Review your message in WhatsApp before sending.</small>
+      </form>
+    </section>
+    <aside aria-labelledby="faq-heading" id="faq" class="wrap block faq">
+      <div><div class="eyebrow"><i></i>FOR STUDENTS &amp; GUARDIANS</div>
+        <h2 id="faq-heading">Frequently Asked Questions</h2></div>
+      <div>
+        <details><summary>Which classes and subjects do you teach?</summary>
+          <p>I teach Mathematics, Physics, Chemistry and ICT for grades 9–12 and help students prepare for university admission tests.</p></details>
+        <details><summary>Can I study online or in person?</summary>
+          <p>Both options are available in Bangla and English. For in-person classes, include your area when you contact me so I can confirm availability.</p></details>
+        <details><summary>How long is a session and what does it cost?</summary>
+          <p>Share your level, subject and preferred schedule through the <a href="#contact">inquiry form</a> or call me. We can confirm the duration and fee before you book.</p></details>
+        <details><summary>Can I request mentorship separately?</summary>
+          <p>Yes. Choose a focus on the <a href="./mentorship.html">mentorship page</a> to discuss a session without joining regular classes.</p></details>
+        <details><summary>Where can I see a previous lesson?</summary>
+          <p>Visit the <a href="./slides.html">class library</a>, search by topic and select Read Slides. You can zoom in, jump to a page or open the full PDF.</p></details>
+      </div>
+    </aside>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="./index.html" aria-label="Opekkhok home"><img src="./assets/mark.svg" alt="" width="42" height="38"><span class="wordmark" lang="bn">অপেক্ষক</span></a>
+    <span class="copyright" lang="en">© 2026 অপেক্ষক. All rights reserved.</span>
+    <a href="#faq">FAQ</a>
+    <a href="#top">Back to Top ↑</a>
+  </footer>
+</body>
+</html>
