@@ -1,0 +1,9 @@
+# The deployed site lives under docs. Count its source as application code.
+docs/*.html linguist-documentation=false linguist-detectable=true
+docs/**/*.js linguist-documentation=false linguist-detectable=true
+docs/**/*.css linguist-documentation=false linguist-detectable=true
+.github/** linguist-documentation=true
+*.pdf binary
+*.webp binary
+*.png binary
+*.ttf binary
