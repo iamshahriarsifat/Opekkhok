@@ -256,8 +256,14 @@ if (bangla) {
   document.documentElement.lang = "bn";
   toggle.textContent = "English";
   toggle.lang = "en";
-  for (const link of document.querySelectorAll('a[href^="./"][href*=".html"]')) {
-    link.search = "?lang=bn";
+  // Hosts may replace relative .html links with shorter URLs, including / for home.
+  for (const link of document.querySelectorAll("a[href]")) {
+    const href = link.getAttribute("href");
+    if (link === toggle || href.startsWith("#") || link.origin !== location.origin) continue;
+    if (!/\/(?:index|slides|stories|mentorship)(?:\.html)?\/?$|\/$/.test(link.pathname)) continue;
+    const target = new URL(link.href);
+    target.searchParams.set("lang", "bn");
+    link.href = target.href;
   }
   for (const option of document.querySelectorAll("option")) option.value = option.value;
   for (const root of [document.documentElement, document.querySelector("template")?.content].filter(Boolean)) {
