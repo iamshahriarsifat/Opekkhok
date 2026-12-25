@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="28" role="img" aria-label="GRADES 9–12 + ADMISSION">
+  <rect width="222" height="28" fill="#273955" rx="4"/>
+  <path d="M77 0h141q4 0 4 4v20q0 4-4 4h-141Z" fill="#365ace"/>
+  <g fill="white" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" letter-spacing="1" text-anchor="middle">
+    <text x="38.5" y="18">GRADES</text>
+    <text x="149.5" y="18" fill="#ffffff">9–12 + ADMISSION</text>
+  </g>
+</svg>
