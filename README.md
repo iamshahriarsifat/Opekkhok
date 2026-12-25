@@ -1,160 +1,164 @@
 <div align="center">
 
-<a href="https://opekkhok.netlify.app/"><img src=".github/brand/opekkhok.svg" width="100%" alt="Opekkhok · Math and science with Shahriar Sifat"></a>
+<a href="https://opekkhok.netlify.app/"><img src=".github/brand/opekkhok.svg" width="100%" alt="Opekkhok — my personal tutoring website"></a>
 
-# অপেক্ষক &nbsp;·&nbsp; Opekkhok
+### [Check out the live site → https://opekkhok.netlify.app/](https://opekkhok.netlify.app/)
 
-**A teaching portfolio and class library** &nbsp; / &nbsp; **BUET CSE ’25**
-
-<a href="https://opekkhok.netlify.app/#teaching"><img src=".github/brand/tuition.svg" alt="Grades 9–12 and admission preparation"></a>
+<a href="docs/index.html"><img src=".github/brand/html.svg" alt="HTML5"></a>
+<a href="docs/css"><img src=".github/brand/css.svg" alt="CSS"></a>
+<a href="docs/js"><img src=".github/brand/javascript.svg" alt="JavaScript"></a>
 <a href="https://opekkhok.netlify.app/?lang=bn"><img src=".github/brand/locale.svg" alt="English and Bangla"></a>
 <a href="https://opekkhok.netlify.app/"><img src=".github/brand/site.svg" alt="Live on Netlify"></a>
 <a href="LICENSE"><img src=".github/brand/license.svg" alt="MIT license for the source code"></a>
 
-*I built Opekkhok for my own tutoring practice in Bangladesh. It’s where I share the notes I write in class and where students can pick up a problem again on their phones.*
-
-### [Check out the live site → opekkhok.netlify.app](https://opekkhok.netlify.app/)
-
-[বাংলায় দেখুন](https://opekkhok.netlify.app/?lang=bn) &nbsp; · &nbsp; [Class slides](https://opekkhok.netlify.app/slides) &nbsp; · &nbsp; [Physics demo](https://opekkhok.netlify.app/slides#momentum) &nbsp; · &nbsp; [Mentorship](https://opekkhok.netlify.app/mentorship)
+**[বাংলায় দেখুন](https://opekkhok.netlify.app/?lang=bn)** &nbsp; · &nbsp; [Mobile preview](#mobile-preview) &nbsp; · &nbsp; [Implementation](#implementation) &nbsp; · &nbsp; [Source map](#source-map) &nbsp; · &nbsp; [Deployment](#deployment)
 
 </div>
 
-[![Opekkhok on desktop, with my tutor profile and an illustration of light passing through a prism](.github/preview/desktop.png)](https://opekkhok.netlify.app/)
+## Why I built Opekkhok
 
-<div align="center">
+I built **Opekkhok (অপেক্ষক)** for my own tutoring practice. I wanted a single link I could send to a family asking about classes, and a much more precise link I could send to a student stuck on one line of a solution.
 
-[Overview](#overview) &nbsp; • &nbsp; [Phone view](#phone-view) &nbsp; • &nbsp; [Class library](#class-library) &nbsp; • &nbsp; [How it works](#how-it-works) &nbsp; • &nbsp; [Structure](#structure) &nbsp; • &nbsp; [Run locally](#run-locally)
+That second use case shaped the project. A link should open the exact page on a phone. Zooming should keep the tapped part of the diagram in view. Pressing Back should return to the search results in one step, even after reading several pages. I built the reader around those interactions.
 
-</div>
+[![Desktop view of Opekkhok with its responsive navigation and prism illustration](.github/preview/desktop.png)](https://opekkhok.netlify.app/)
 
-## Overview
-
-I’m **Shahriar Sifat**, a Computer Science &amp; Engineering student at BUET. I teach Mathematics, Physics, Chemistry and ICT to students in grades 9–12 and help them prepare for university and engineering admission tests.
-
-A useful link after a lesson is often a single page. If a student asks about the slope of a displacement–time graph, I can send [the exact page we worked through](https://opekkhok.netlify.app/slides#read/momentum/1). They can zoom in on the construction, swipe to the next problem or open the whole PDF.
-
-For families getting to know me, the same site brings together my [admission ranks](https://opekkhok.netlify.app/#ranks), [board results](https://opekkhok.netlify.app/#board-results) and [Olympiad achievements](https://opekkhok.netlify.app/#olympiads). They can look through a complete lesson before asking about classes.
-
-<div align="center">
-
-| 📚 Complete PDFs | 📝 Class pages | 🎓 Online batches | 🌐 Languages | 🧪 Teaching subjects |
-|:---:|:---:|:---:|:---:|:---:|
-| **6** | **55** | **5** | **2** | **4** |
-
-</div>
-
-## Phone view
+## Mobile preview
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://opekkhok.netlify.app/?lang=bn"><img src=".github/preview/mobile-bangla.png" alt="Bangla homepage on a phone"></a></td>
-<td width="33%" align="center"><a href="https://opekkhok.netlify.app/slides#read/momentum/1"><img src=".github/preview/mobile-reader.png" alt="Handwritten graph and annotations in the phone reader"></a></td>
-<td width="33%" align="center"><a href="https://opekkhok.netlify.app/stories#reviews"><img src=".github/preview/mobile-feedback.png" alt="Private review and success story options on a phone"></a></td>
+<td width="33%" align="center"><a href="https://opekkhok.netlify.app/?lang=bn"><img src=".github/preview/mobile-bangla.png" alt="Mobile homepage with the Bangla interface"></a></td>
+<td width="33%" align="center"><a href="https://opekkhok.netlify.app/slides#read/momentum/1"><img src=".github/preview/mobile-reader.png" alt="The full-screen page reader with zoom and touch controls"></a></td>
+<td width="33%" align="center"><a href="https://opekkhok.netlify.app/mentorship#signature"><img src=".github/preview/mobile-guidance.png" alt="A responsive layout with a context-aware WhatsApp action"></a></td>
 </tr>
-<tr><th>বাংলা হোমপেজ</th><th>Slide reader</th><th>Student feedback</th></tr>
+<tr><th>Language switch</th><th>Touch controls</th><th>Contact flow</th></tr>
 </table>
 
-| Section | What you can do |
-|:--|:--|
-| 🏫 [Teaching](https://opekkhok.netlify.app/#teaching) | Choose a study level, subjects, curriculum and class format. Review the WhatsApp draft before you send it. |
-| 🧭 [Signature Mentorship](https://opekkhok.netlify.app/mentorship#signature) | Discuss a personal study plan or arrange a single session on an exam, routine or recent test. [Mobile preview](.github/preview/mobile-guidance.png) |
-| 💬 [Reviews and stories](https://opekkhok.netlify.app/stories#reviews) | Send feedback privately. Students decide whether their words can appear on the site and how to credit them. |
-| 📅 [Latest notes](https://opekkhok.netlify.app/stories#notes) | Jump straight to a recent class by date and batch. |
+## Implementation
 
-## Class library
+### 🧭 A reader that respects the Back button
 
-[![The desktop library with batch filters, bilingual search and page previews from actual lessons](.github/preview/class-library.png)](https://opekkhok.netlify.app/slides)
+Opening a document creates one browser history entry. Swiping through it updates that entry with `history.replaceState()`. The URL changes with each page, so it stays shareable without adding a long trail of Back clicks. Opening a shared URL directly takes a different path. Closing the dialog returns the visitor to the library without sending them away from the site.
 
-These are six complete sets of notes and practice sheets from my online batches. Search for **ভরবেগ** or **momentum** to open the same lesson. The original handwriting stays intact in both languages.
+[Try a direct link](https://opekkhok.netlify.app/slides#read/optics/4) · [Reader and history code](docs/js/site.js)
 
-| Subject | Open in the reader | Batch | Pages | File |
-|:--|:--|:--|--:|:--|
-| 🔵 Physics | [Conservation of Momentum](https://opekkhok.netlify.app/slides#read/momentum/1) | CGWC ’28 | 9 | [PDF](docs/slides/momentum.pdf) |
-| 🟠 Mathematics | [Conic Sections Problem Set](https://opekkhok.netlify.app/slides#read/conics/1) | ALH ’27 | 9 | [PDF](docs/slides/conics.pdf) |
-| 🔵 Physics | [Physical Optics](https://opekkhok.netlify.app/slides#read/optics/1) | VNSC ’27 | 12 | [PDF](docs/slides/optics.pdf) |
-| 🔵 Physics | [Projectile Motion &amp; Electric Potential](https://opekkhok.netlify.app/slides#read/rgc-lecture-03/1) | RGC ’28 | 10 | [PDF](docs/slides/rgc-lecture-03.pdf) |
-| 🟢 Chemistry | [Chemical Equilibrium](https://opekkhok.netlify.app/slides#read/hsc26-05-14/1) | HSC ’26 | 4 | [PDF](docs/slides/hsc26-05-14.pdf) |
-| 🟢 Chemistry | [Bond Fission &amp; Free Radicals](https://opekkhok.netlify.app/slides#read/vnsc-lecture-06/1) | VNSC ’27 | 11 | [PDF](docs/slides/vnsc-lecture-06.pdf) |
+### 🔎 Bilingual search and navigation
 
-### A question from physics
+I keep English and Bangla titles on the same record. Search normalizes Unicode, punctuation and Bengali digits, then checks each search term against the same index. The language switch carries the current search and filters in the URL. Both local HTML filenames and Netlify’s shorter page addresses are supported in the source.
 
-A 2 kg cart moves right at 2 m/s. A 1 kg cart moves left at 1 m/s. They stick together. **Which way do they roll?**
-
-[Predict the direction and play the collision →](https://opekkhok.netlify.app/slides#momentum)
+[Try a Bangla search](https://opekkhok.netlify.app/slides?lang=bn&q=%E0%A6%AD%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%97) · [Language handling](docs/js/language.js) · [Search index](docs/js/site.js)
 
 <details>
-<summary>Check the calculation</summary>
+<summary><strong>View the desktop search interface</strong></summary>
 
-Taking right as positive, the carts carry +4 and −1 kg·m/s of momentum. Together they have 3 kg·m/s of momentum and a mass of 3 kg. They roll **right at 1 m/s**.
-
-The diagram uses the same speed ratio as the problem. With reduced motion enabled, the diagram and worked solution remain available.
+[![Desktop search interface with filters, previews and separate open-file actions](.github/preview/class-library.png)](https://opekkhok.netlify.app/slides)
 
 </details>
 
-## How it works
+### 📱 Responsive layout and rendering
 
-| Technology | What I used it for |
+| Design decision | Implementation |
 |:--|:--|
-| **HTML &amp; CSS** | Semantic pages, native dialogs, responsive grids and the dark blue layout. |
-| **JavaScript** | Batch filters, bilingual search, phone gestures, keyboard controls and WhatsApp drafts. |
-| **SVG &amp; Web Animations** | A replayable collision diagram with a reduced-motion option. |
-| **WebP &amp; PDF** | A page can load on its own while the complete document stays available. |
-| **GitHub &amp; Netlify** | Source control and static hosting. The site runs without a build step or a database. |
+| Keep the first view light | The reader requests individual WebP previews. It opens the original PDF only when the visitor chooses it. |
+| Keep the point of interest visible | The zoom handler maps a tap to the displayed image, accounting for the empty space around it. Swipe navigation pauses while zoomed in. |
+| Keep controls usable by keyboard | A native dialog handles focus. Arrow keys change pages, Escape closes the reader, and controls have translated labels. |
+| Make components fit their available space | CSS Grid, container queries and fluid type adapt the layout. The Bengali font is bundled locally. |
 
-The reader keeps the lesson and page in the address. For example, [`#read/optics/4`](https://opekkhok.netlify.app/slides#read/optics/4) opens page four. Changing pages replaces the current history entry, so Back returns to the library in one step when you started there.
+[Shared styles](docs/css/style.css) · [Inner pages](docs/css/inside.css) · [Reader markup](docs/slides.html)
 
-## Structure
+### 🎬 Motion with a purpose
+
+I used SVG and the Web Animations API for a replayable collision. The two objects travel different distances in the same time, reach the same contact point and continue together. Each replay cancels the earlier animation. When a visitor prefers reduced motion, the diagram and explanation stay available.
+
+[Play the demo](https://opekkhok.netlify.app/slides#momentum) · [Animation source](docs/js/collision.js)
+
+### 💬 Enquiries and student feedback
+
+The contact form builds a WhatsApp draft from the selected options. Choosing multiple subjects reveals checkboxes and requires at least two selections. The visitor can edit the message before sending it.
+
+Reviews and success stories have separate prompts. Students choose whether to share their words and how to be credited. I add approved entries to a small data file, and the page renders them as plain text. The website has no public submission database.
+
+[Contact form](https://opekkhok.netlify.app/#contact) · [Reviews and stories](https://opekkhok.netlify.app/stories#reviews) · [Rendering code](docs/js/stories.js)
+
+## Source map
 
 ```text
 Opekkhok/
 ├── .github/
-│   ├── brand/              README artwork and badges
-│   └── preview/            Desktop and mobile screenshots
-├── docs/                   Public website
-│   ├── index.html          Tutor profile, results and tuition
-│   ├── slides.html         Library, reader and physics demo
-│   ├── mentorship.html     Personal study plans and sessions
-│   ├── stories.html        Reviews, success stories and notes
-│   ├── assets/             Branding, fonts and institution logos
-│   ├── css/                Site and inner-page styles
-│   ├── data/               Lesson catalogue and approved student entries
-│   ├── js/                 Navigation, language, reader and animation
-│   └── slides/             Complete PDFs and WebP previews
-├── netlify.toml            Publish directory
+│   ├── brand/           SVG banner and badges
+│   └── preview/         Screenshots of the running site
+├── docs/                Netlify publish directory
+│   ├── assets/          Typeface, illustrations and logos
+│   ├── css/             Shared styles and responsive layouts
+│   ├── data/            Content records and approved feedback
+│   ├── js/              Navigation, search, reader and motion
+│   ├── slides/          Documents and WebP page previews
+│   ├── index.html       Landing page
+│   ├── slides.html      Search and reader
+│   ├── mentorship.html  Enquiry flow
+│   └── stories.html     Student contributions and updates
+├── netlify.toml         Deployment configuration
 ├── LICENSE
 └── README.md
 ```
 
 ## Run locally
 
+The published site uses HTML, CSS and plain JavaScript. Clone the repository and open `docs/index.html` directly, or serve it on localhost with Python 3.
+
 ```sh
 git clone https://github.com/iamshahriarsifat/Opekkhok.git
 cd Opekkhok
+python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
 
-Open `docs/index.html` in a browser. To test through a local web server with Python 3 installed, run `python -m http.server 8080 --bind 127.0.0.1 --directory docs` and visit [localhost](http://127.0.0.1:8080/).
+Open [localhost:8080](http://127.0.0.1:8080/). No package installation or build step is required to run the site.
+
+## Deployment
+
+I keep the source on **GitHub** and host the site on **Netlify**. The first deployment was a manual upload through the Netlify CLI. I published just `docs/`, claimed the project in my Netlify account, enabled public access and checked the live address in a signed-out browser.
+
+[**netlify.toml**](netlify.toml) sets the publish directory. The README images and repository files stay outside the web root.
+
+```toml
+[build]
+  publish = "docs"
+```
 
 <details>
-<summary>Adding a lesson and publishing a change</summary>
+<summary><strong>How to deploy an update</strong></summary>
 
-1. Give the PDF a short lowercase ID and save it under `docs/slides/`.
-2. Export one WebP per page in `docs/slides/previews/`, numbered from 1, such as `optics-1.webp`.
-3. Add the ID, titles in both languages, batch, page count and size to `docs/data/library.js`.
-4. Test the first and last pages in the reader and open the PDF. Check the Bangla view on a phone.
-5. Publish only `docs/`. Keep private student messages and unpublished originals out of the repository.
+The manual deployment and the Git repository are separate. A push to GitHub updates the source. To update an existing Netlify project, upload the new `docs` folder to that project or use the Netlify CLI from the repository root.
+
+```sh
+netlify login
+netlify link
+netlify deploy --dir=docs --no-build
+```
+
+Select your existing project when linking. Open the preview and check both languages. Once the preview looks right, publish the same folder to production.
+
+```sh
+netlify deploy --dir=docs --no-build --prod
+```
 
 </details>
 
+### Checks I run before publishing
+
+- Switch languages on desktop and mobile, follow a navigation link and check that the selected language stays active.
+- Filter the library, open a result, move through the reader and return to the original search.
+- Test tap-to-zoom, keyboard controls and reduced motion.
+- Check the WhatsApp draft in both languages without sending a message.
+
 ## License
 
-The original website code is available under the [MIT License](LICENSE). Course notes, page images, student contributions, branding and institutional logos are outside that grant. The bundled Bengali typeface has its own [SIL Open Font License](docs/assets/FONT-LICENSE.txt).
+The original website code is available under the [MIT License](LICENSE). Teaching materials, student contributions, screenshots, brand artwork and institutional logos are outside that grant. The bundled Bengali typeface has its own [SIL Open Font License](docs/assets/FONT-LICENSE.txt).
 
 ---
 
 <div align="center">
 
-**[Shahriar Sifat](https://github.com/iamshahriarsifat)** &nbsp; · &nbsp; Computer Science &amp; Engineering &nbsp; · &nbsp; BUET ’25
-
-[Visit Opekkhok](https://opekkhok.netlify.app/) &nbsp; • &nbsp; [Read a lesson](https://opekkhok.netlify.app/slides) &nbsp; • &nbsp; [Ask about tuition](https://opekkhok.netlify.app/#contact)
+**Built by [Shahriar Sifat](https://github.com/iamshahriarsifat)** &nbsp; · &nbsp; [Visit Opekkhok ↗](https://opekkhok.netlify.app/)
 
 </div>

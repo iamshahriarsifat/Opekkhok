@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="238" viewBox="0 0 1100 238" role="img" aria-labelledby="title desc">
-  <title id="title">Opekkhok | Mathematics and science</title>
+  <title id="title">Opekkhok | Personal tutoring website</title>
   <desc id="desc">A beam of light travels through a triangular prism and separates into a spectrum on a navy graph-paper background.</desc>
   <defs>
     <linearGradient id="board"><stop stop-color="#091931"/><stop offset="1" stop-color="#142e53"/></linearGradient>
@@ -19,7 +19,7 @@
         <circle cx="52" cy="17" r="4.5" fill="#ffb341"/>
       </g>
       <text x="154" y="120" font-size="77" font-weight="700" fill="#f4f8ff" letter-spacing="-3">Opekkhok</text>
-      <text x="51" y="181" font-size="21" font-weight="600" fill="#8ce6dd" letter-spacing="3">MATH &amp; SCIENCE  /  SHAHRIAR SIFAT</text>
+      <text x="51" y="181" font-size="21" font-weight="600" fill="#8ce6dd" letter-spacing="3">PERSONAL TUTORING WEBSITE</text>
       <circle cx="816" cy="125" r="101" fill="none" stroke="#7097c2" stroke-dasharray="3 7"/>
       <path d="M715 192L814 24L913 192Z" fill="url(#glass)" stroke="#b3d5f7" stroke-width="2.5" stroke-linejoin="round"/>
       <path d="M563 155L756 122L875 128" fill="none" stroke="#efffff" stroke-width="4"/>
