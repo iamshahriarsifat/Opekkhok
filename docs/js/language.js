@@ -63,7 +63,7 @@ if (bangla) {
   "PERSONALISED PLAN": "আপনার জন্য পরিকল্পনা",
   "Book an individual session to work through a study problem, or plan ongoing support around your goals with Signature Mentorship.": "পড়াশোনার কোনো সমস্যা নিয়ে আলাদা সেশন নিতে পারেন। নিয়মিত দিকনির্দেশনার জন্য আপনার লক্ষ্য অনুযায়ী সিগনেচার মেন্টরশিপের পরিকল্পনাও করতে পারেন।",
   "FROM THE CLASSROOM": "ক্লাসের অভিজ্ঞতা",
-  "Which lesson helped you most? Send me a private message about your experience. I’ll ask before sharing your words or your name here.": "কোন ক্লাসটি সবচেয়ে বেশি কাজে লেগেছে? ব্যক্তিগত মেসেজে আপনার অভিজ্ঞতা জানাতে পারেন। এখানে আপনার কথা বা নাম প্রকাশের আগে অনুমতি নেব।",
+  "Which lesson helped you most? Tell me on WhatsApp. You choose whether your review appears here and whether it includes your name.": "কোন ক্লাসটি সবচেয়ে বেশি কাজে লেগেছে? WhatsApp-এ আমাকে জানান। আপনার মতামত এখানে প্রকাশ করব কি না, আর সঙ্গে আপনার নাম থাকবে কি না, তা আপনিই ঠিক করবেন।",
   "Send a review on WhatsApp": "WhatsApp-এ মতামত দিন",
   "Signature Mentorship": "সিগনেচার মেন্টরশিপ",
   "Fee by discussion": "ফি আলোচনা সাপেক্ষে",
@@ -288,7 +288,7 @@ if (bangla) {
     : "পছন্দের সময়, বিষয় বা প্রশ্ন লিখুন…";
   const description = document.querySelector('meta[name="description"]');
   if (document.querySelector(".journal")) {
-    description.content = "শাহরিয়ার সিফাতকে WhatsApp-এ ব্যক্তিগতভাবে মতামত জানান ও সাম্প্রতিক ক্লাসের নোট দেখুন।";
+    description.content = "WhatsApp-এ শাহরিয়ার সিফাতকে ক্লাসের অভিজ্ঞতা জানান ও সাম্প্রতিক নোট দেখুন।";
   } else if (document.querySelector(".library")) {
     description.content = "আগের অনলাইন ব্যাচের ক্লাস স্লাইড ও অনুশীলনী খুঁজুন। প্রতিটি পৃষ্ঠা পড়ুন বা সম্পূর্ণ পিডিএফ খুলুন।";
   } else {
