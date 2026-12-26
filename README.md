@@ -78,7 +78,7 @@ The contact form builds a WhatsApp draft from the selected options. Choosing mul
 
 Reviews and success stories have separate prompts. Students choose whether to share their words and how to be credited. I add approved entries to a small data file, and the page renders them as plain text. The website has no public submission database.
 
-[Contact form](https://opekkhok.netlify.app/#contact) · [Reviews and stories](https://opekkhok.netlify.app/stories#reviews) · [Rendering code](docs/js/stories.js)
+[Contact form](https://opekkhok.netlify.app/#contact) · [Reviews and stories](https://opekkhok.netlify.app/stories#reviews) · [Mobile screenshot](.github/preview/mobile-feedback.png) · [Rendering code](docs/js/stories.js)
 
 ## Source map
 
@@ -128,7 +128,7 @@ I keep the source on **GitHub** and host the site on **Netlify**. The first depl
 <details>
 <summary><strong>How to deploy an update</strong></summary>
 
-The manual deployment and the Git repository are separate. A push to GitHub updates the source. To update an existing Netlify project, upload the new `docs` folder to that project or use the Netlify CLI from the repository root.
+I preview changes on the existing Netlify project, then publish the same folder. A push to GitHub updates the source only. With the Netlify CLI installed, run these commands from the repository root.
 
 ```sh
 netlify login
@@ -143,6 +143,12 @@ netlify deploy --dir=docs --no-build --prod
 ```
 
 </details>
+
+### Keeping Bangla active after deployment
+
+A mobile browser test caught a language switch. Opening Student Reviews from the Bangla homepage brought up the English page. Locally the link was `stories.html#reviews`, while Netlify served `/stories#reviews`. My language switch only recognized the first form.
+
+I [changed the link handling](https://github.com/iamshahriarsifat/Opekkhok/commit/cb0993d10b9b97fbe14e4523023cc0fcdd4c8e97) to recognize both URL formats and add the language to the query string without losing the section anchor. The same link now opens [the reviews section in Bangla](https://opekkhok.netlify.app/stories?lang=bn#reviews). To verify the fix, follow the links from the Bangla homepage to Reviews, Slides, Mentorship and back. Each page should stay in Bangla.
 
 ### Checks I run before publishing
 
